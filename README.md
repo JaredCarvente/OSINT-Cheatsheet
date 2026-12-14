@@ -24,6 +24,7 @@ This cheatsheet is a curated collection of tools, resources, and references for 
 - https://whatsmyname.app/
 - https://www.social-searcher.com/
 - https://www.osint.industries/
+- [UserSearch](https://usersearch.com/) — Research usernames, email addresses and phone numbers across public sources and integrated premium data in one platform. Some username searches work without an account; full access requires an account and premium data is paid.
 
 ---
 
